@@ -1,19 +1,27 @@
-import Database from 'better-sqlite3';
+import { Pool } from 'pg';
 const { createSlugWithHash } = require('../utils/slugify');
 
-export default function handler(req, res) {
-  const db = new Database('urunler.db', { readonly: true });
+const pool = new Pool({
+  connectionString: 'postgresql://neondb_owner:npg_LsmpxowXf8T5@ep-bitter-smoke-aew7d3nn-pooler.c-2.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require',
+});
 
-  // linkguncellendigimi alanını da çek!
-  const products = db.prepare(`
-    SELECT id, title, category, introduction, pricing, access_type, linkguncellendigimi
-    FROM urunler
-  `).all();
+export default async function handler(req, res) {
+  try {
+    // linkguncellendigimi alanı dahil hepsini çekiyoruz
+    const { rows: products } = await pool.query(`
+      SELECT id, title, category, introduction, pricing, access_type, linkguncellendigimi
+      FROM urunler
+    `);
 
-  const productsWithSlugs = products.map(product => ({
-    ...product,
-    slug: createSlugWithHash(product.title, product.id)
-  }));
+    const productsWithSlugs = products.map(product => ({
+      ...product,
+      slug: createSlugWithHash(product.title, product.id)
+    }));
 
-  res.status(200).json(productsWithSlugs);
+    return res.status(200).json(productsWithSlugs);
+
+  } catch (error) {
+    console.error(error);
+    return res.status(500).json({ error: 'Database error' });
+  }
 }
