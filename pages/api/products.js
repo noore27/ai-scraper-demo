@@ -1,5 +1,5 @@
 import { Pool } from 'pg';
-const { createSlugWithHash } = require('../utils/slugify');
+const { createSlugWithHash } = require('../../utils/slugify');
 
 const pool = new Pool({
   connectionString: 'postgresql://neondb_owner:npg_LsmpxowXf8T5@ep-bitter-smoke-aew7d3nn-pooler.c-2.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require',

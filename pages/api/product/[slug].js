@@ -1,5 +1,5 @@
 const { Pool } = require('pg');
-const { createSlugWithHash } = require('../../utils/slugify');
+const { createSlugWithHash } = require('../../../utils/slugify');
 
 // Pool'u global tanımla (bunu dosya başında bir kez çağırmak idealdir)
 const pool = new Pool({
