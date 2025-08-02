@@ -1,24 +1,25 @@
-import type { NextApiRequest, NextApiResponse } from 'next';
-import { Pool } from 'pg';
+import type { NextApiRequest, NextApiResponse } from 'next'
+import { Pool } from 'pg'
 
+// Bağlantı stringi sadece env'den okunuyor!
 const pool = new Pool({
-  connectionString: 'postgresql://neondb_owner:npg_LsmpxowXf8T5@ep-bitter-smoke-aew7d3nn-pooler.c-2.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require',
-});
+  connectionString: process.env.DATABASE_URL,
+})
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
   if (req.method !== 'POST') {
-    return res.status(405).json({ error: "Method Not Allowed" });
+    return res.status(405).json({ error: 'Method Not Allowed' })
   }
 
-  const data = req.body;
+  const data = req.body
 
-  // Zorunlu alanlar
+  // Zorunlu alan kontrolü
   if (!data.title || !data.category) {
-    return res.status(400).json({ error: "Missing required fields" });
+    return res.status(400).json({ error: 'Missing required fields' })
   }
 
   try {
-    // Tabloyu oluştur (varsa tekrar oluşturmaz, sorun olmaz)
+    // Tabloyu oluştur (varsa tekrar oluşturmaz)
     await pool.query(`
       CREATE TABLE IF NOT EXISTS urunler (
         id SERIAL PRIMARY KEY,
@@ -38,9 +39,9 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         tags TEXT,
         linkguncellendigimi TEXT
       )
-    `);
+    `)
 
-    // Insert sorgusu (PostgreSQL'de ? yerine $1, $2 kullanılır)
+    // Insert sorgusu (Postgres'de $1, $2 vs kullanılır)
     const insertQuery = `
       INSERT INTO urunler (
         title, category, introduction, target_audience,
@@ -50,7 +51,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       ) VALUES (
         $1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15
       )
-    `;
+    `
 
     const values = [
       data.title,
@@ -67,14 +68,14 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       data.justification,
       data.link,
       data.tags,
-      data.linkguncellendigimi ?? "false"
-    ];
+      data.linkguncellendigimi ?? 'false'
+    ]
 
-    await pool.query(insertQuery, values);
+    await pool.query(insertQuery, values)
 
-    return res.status(200).json({ ok: true, message: "Product inserted!" });
+    return res.status(200).json({ ok: true, message: 'Product inserted!' })
   } catch (err) {
-    console.error(err);
-    return res.status(500).json({ error: "Database error" });
+    console.error(err)
+    return res.status(500).json({ error: 'Database error' })
   }
 }
