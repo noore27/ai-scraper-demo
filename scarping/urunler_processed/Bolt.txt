@@ -1,0 +1,17 @@
+- Title: Bolt  
+- What it does: Tool for building software quickly with immediate feedback  
+- Pros:
+  - Quick setup and immediate testing
+  - Comprehensive build and deployment instructions
+  - User-friendly for rapid prototyping
+- Cons:
+  - Instructions may lack clarity
+  - Potential CSS deprecation warnings
+- Who it's for: Developers needing rapid prototyping, non-technical users  
+- Who it's not for: Users requiring detailed technical control  
+- Why buy it: Fast and efficient tool for building MVPs  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [stackblitz.com](https://stackblitz.com)  
+- Category: Coding Assistant  
+- Tags: software, development, rapid, prototyping, feedback, build, deploy, MVP

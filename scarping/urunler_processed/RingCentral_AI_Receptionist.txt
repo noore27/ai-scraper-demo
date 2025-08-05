@@ -1,0 +1,16 @@
+- Title: RingCentral AI Receptionist  
+- What it does: Automates call handling with conversational AI  
+- Pros:
+  - Operates 24/7, ensuring no missed calls
+  - Provides natural, conversational interactions
+  - Reduces inbound call handling time by up to 50%
+- Cons:
+  - May not handle complex inquiries as effectively as a human
+- Who it's for: Businesses in healthcare, legal services, retail, and financial services  
+- Who it's not for: Companies with minimal call volume  
+- Why buy it: Enhances customer engagement and operational efficiency  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [RingCentral AI Receptionist](https://www.ringcentral.com)  
+- Category: Chatbot / Conversational Assistant  
+- Tags: AI, receptionist, call handling, automation, customer service, efficiency, productivity, conversational AI

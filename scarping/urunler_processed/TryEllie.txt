@@ -1,0 +1,16 @@
+- Title: TryEllie  
+- What it does: Streamlines email management with AI-generated responses  
+- Pros:
+  - Adapts to your unique writing style
+  - Offers a risk-free trial with a browser extension
+  - Saves time by automating email responses
+- Cons:
+  - May not capture nuanced tones in complex emails
+- Who it's for: Professionals managing high email volumes  
+- Who it's not for: Users with minimal email communication  
+- Why buy it: Enhances email productivity while maintaining personal touch  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [TryEllie](https://www.tryellie.com)  
+- Category: Email Assistant  
+- Tags: AI, email, productivity, automation, writing, communication, assistant, management

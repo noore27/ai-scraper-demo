@@ -1,0 +1,17 @@
+- Title: VEED  
+- What it does: Converts ideas into videos using text-to-video AI, text-to-voice, and stock footage.  
+- Pros:
+  - Offers a wide range of video creation tools.
+  - Includes text-to-voice and background music features.
+  - User-friendly interface for quick video production.
+- Cons:
+  - May require a subscription for full features.
+  - Output quality can depend on input content.
+- Who it's for: Content creators, marketers, educators.  
+- Who it's not for: Users not interested in video content creation.  
+- Why buy it: Create professional videos quickly and easily with AI assistance.  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [veed.io](https://www.veed.io)  
+- Category: Video Generator  
+- Tags: video, creation, AI, text-to-video, editing, content, marketing, production

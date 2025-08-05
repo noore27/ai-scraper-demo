@@ -1,0 +1,83 @@
+# 🧠 AI Tool Scraping & Content Generation Pipeline
+
+This Python script executes a multi-step scraping and processing pipeline that collects data about AI tools from the web, generates SEO-optimized content using OpenAI, and prepares structured data for publishing to a directory website.
+
+⚠️ This is a simplified and partial version of the original project. Business logic and production-level implementations have been intentionally omitted or removed due to licensing.
+
+---
+
+## 📌 Pipeline Overview
+
+### 1. 🔎 Web Scraping
+The script begins by performing automated Google searches to discover AI tools and collect initial data such as:
+- Tool names
+- URLs
+- Short descriptions
+- Metadata
+
+→ Function: `run_scraping()`
+
+---
+
+### 2. 🧠 OpenAI Analysis
+Each scraped tool is processed through OpenAI to generate enriched content:
+- SEO-friendly tool descriptions
+- Pros and cons
+- Suggested categories
+- Target audience analysis
+
+→ Function: `run_openai_analysis()`
+
+---
+
+### 3. 📄 Splitting & Structuring Data
+The generated OpenAI outputs are parsed and saved into individual `.txt` files, one per AI tool.
+
+→ Function: `urunleri_txtye_yaz()`
+
+---
+
+### 4. 🧹 Title Deduplication
+To avoid duplicate listings, tool titles are cleaned and deduplicated.
+
+→ Function: `urun_basliklarini_topla_ve_tekillestir()`
+
+---
+
+### 5. 🖼️ Icon & Screenshot Enhancement
+Each `.txt` file is enriched with optional icons or screenshots of the corresponding tools.
+
+→ Function: `txtlere_iconphoto_ekle()`
+
+---
+
+### 6. ✍️ Marketing Copy Generation
+Additional AI-powered writing is applied to each product, preparing extended marketing-oriented descriptions for display.
+
+→ Function: `run_on_txt_files()`
+
+---
+
+### 7. 🗃️ Database Import
+All structured `.txt` files are imported into a database for integration with the frontend.
+
+→ Function: `db_tools.import_all_txt_files()`
+
+---
+
+## 🛠️ Technologies Used
+
+- **Python**
+- **OpenAI API**
+- **File system operations**
+- **Custom scraping logic (not included)**
+- **Custom content generation templates (not included)**
+
+---
+
+## 🚫 License & Limitations
+
+This repository contains only a partial and non-functional overview of the scraping system.  
+The full version is commercially licensed and was developed for a private client.
+
+All rights reserved © [Your Name] – 2025

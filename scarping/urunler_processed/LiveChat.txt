@@ -1,0 +1,16 @@
+- Title: LiveChat  
+- What it does: Automates chatbots for website visitor engagement  
+- Pros:
+  - Easy setup and deployment
+  - Converts visitors into customers
+  - Enhances customer engagement
+- Cons:
+  - May require customization for specific needs
+- Who it's for: Website owners, customer service teams, marketers  
+- Who it's not for: Websites without visitor interaction needs  
+- Why buy it: Boosts engagement with automated chatbots  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [LiveChat](https://www.livechat.com)  
+- Category: Chatbot / Conversational Assistant  
+- Tags: chatbot, AI, automation, engagement, website, visitors, LiveChat, customer

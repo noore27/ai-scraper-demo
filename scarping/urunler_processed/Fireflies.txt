@@ -1,0 +1,18 @@
+- Title: Fireflies  
+- What it does: Automates note-taking and transcription for meetings  
+- Pros:
+  - Integrates with popular video conferencing tools
+  - Provides insights into conversations
+- Cons:
+  - Limited to meeting environments
+  - May require subscription for full features
+- Who it's for: Business professionals, team leaders, project managers  
+- Who it's not for: Users needing offline transcription services  
+- Why buy it: Enhance productivity with automated meeting notes  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Fireflies](https://fireflies.ai/)  
+- Category: Meeting / Note-taking Tool  
+- Tags: AI, transcription, meetings, notes, productivity, automation, business, conferencing
+
+iconphoto: https://fireflies.ai/favicon.ico

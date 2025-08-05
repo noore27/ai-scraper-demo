@@ -1,0 +1,16 @@
+- Title: Cursor AI Code Editor  
+- What it does: AI-assisted code editor for faster development and debugging  
+- Pros:
+  - Integrates with VS Code extensions
+  - Supports latest LLMs for coding
+  - Speeds up development and debugging
+- Cons:
+  - Limited to VS Code users
+- Who it's for: Developers seeking AI-assisted coding tools  
+- Who it's not for: Non-developers or those not using VS Code  
+- Why buy it: Enhances coding efficiency with AI integration  
+- Pricing: Free  
+- Access type: Closed source  
+- Registration/Purchase link: [Cursor](https://www.cursor.so)  
+- Category: Coding Assistant  
+- Tags: coding, AI, development, VS Code, LLM, debugging, productivity, integration

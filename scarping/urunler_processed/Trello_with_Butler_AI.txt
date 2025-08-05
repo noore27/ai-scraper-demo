@@ -1,0 +1,15 @@
+- Title: Trello with Butler AI  
+- What it does: Enhances project management with automation features  
+- Pros:
+  - Automates task assignments and due dates
+  - Custom workflows for streamlined operations
+- Cons:
+  - Requires integration with Trello
+- Who it's for: Project managers, teams needing task automation  
+- Who it's not for: Individuals not using Trello  
+- Why buy it: Streamlines project management with automation  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Trello](https://trello.com)  
+- Category: Project Management  
+- Tags: project management, automation, task management, workflow, productivity, team collaboration, Trello, Butler AI

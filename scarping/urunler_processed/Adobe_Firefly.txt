@@ -1,0 +1,16 @@
+- Title: Adobe Firefly  
+- What it does: Generates and edits images based on text prompts  
+- Pros:
+  - Easy to use
+  - Integrates with Adobe Photoshop
+  - Reduces editing time
+- Cons:
+  - Expensive as part of Adobe's suite
+- Who it's for: Graphic designers, photographers, digital artists  
+- Who it's not for: Users looking for free or low-cost solutions  
+- Why buy it: Streamlines image creation and editing within Photoshop  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Adobe Firefly](https://www.adobe.com/sensei/generative-ai/firefly.html)  
+- Category: Image Generator  
+- Tags: image, editing, design, Photoshop, Adobe, creative, AI, generative

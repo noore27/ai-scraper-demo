@@ -1,0 +1,18 @@
+- Title: Fireflies.ai  
+- What it does: AI tool for managing and improving meetings with transcription and summaries  
+- Pros:
+  - Eliminates need for manual note-taking
+  - Tracks important keywords and topics
+  - Integrates with popular video conferencing platforms
+- Cons:
+  - Transcription accuracy can be inconsistent
+- Who it's for: Professionals needing efficient meeting management  
+- Who it's not for: Users needing perfect transcription accuracy  
+- Why buy it: Improve meeting efficiency with AI-driven transcription and summaries  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Fireflies.ai](https://fireflies.ai/)  
+- Category: Meeting / Note-taking Tool  
+- Tags: AI, meetings, transcription, summaries, keywords, integration, efficiency, productivity
+
+iconphoto: https://fireflies.ai/favicon.ico

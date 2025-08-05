@@ -1,0 +1,17 @@
+- Title: Perplexity AI  
+- What it does: AI-powered search engine providing accurate, summarized answers to complex questions.  
+- Pros:
+  - Provides concise and accurate answers
+  - Simplifies information retrieval
+- Cons:
+  - May not cover all topics comprehensively
+- Who it's for: Researchers, students, professionals seeking quick answers  
+- Who it's not for: Users needing in-depth analysis or niche topics  
+- Why buy it: Get quick, accurate answers to complex questions  
+- Pricing: Free  
+- Access type: Closed source  
+- Registration/Purchase link: [Perplexity AI](https://www.perplexity.ai/)  
+- Category: Data Analysis Tool  
+- Tags: search engine, AI, information, answers, research, questions, data, summary
+
+iconphoto: https://www.perplexity.ai/favicon.ico

@@ -1,0 +1,15 @@
+- Title: Altered Studio  
+- What it does: Transforms speech into different AI-generated voices  
+- Pros:
+  - Wide range of voice options
+  - Convincing voice quality
+- Cons:
+  - Text-to-speech can sound robotic
+- Who it's for: Content creators, podcasters, advertisers  
+- Who it's not for: Users needing natural text-to-speech  
+- Why buy it: Offers diverse voice options for creative projects  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Altered Studio](https://www.altered.ai)  
+- Category: Audio Generator  
+- Tags: voice, AI, audio, transformation, speech, content, creation, podcast

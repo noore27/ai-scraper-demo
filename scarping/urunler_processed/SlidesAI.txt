@@ -1,0 +1,15 @@
+- Title: SlidesAI  
+- What it does: Converts text into structured Google Slides presentations  
+- Pros:
+  - Saves time on presentation creation
+  - Easy to use
+- Cons:
+  - Limited free plan
+- Who it's for: Educators, business professionals, students  
+- Who it's not for: Users not using Google Slides  
+- Why buy it: Streamlines presentation creation process  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [SlidesAI](https://www.slidesai.io)  
+- Category: Presentation/Slides Tool  
+- Tags: presentation, AI, slides, Google, education, business, productivity, tool

@@ -1,0 +1,17 @@
+- Title: Chatbase  
+- What it does: Enables creation of intelligent chatbots for customer service  
+- Pros:
+  - 24/7 customer service capability
+  - Frees up human agents for complex tasks
+  - Scalable solution for businesses
+- Cons:
+  - Limited free plan
+  - May require technical setup
+- Who it's for: Customer service teams, businesses with high customer interaction  
+- Who it's not for: Small businesses with minimal customer service needs  
+- Why buy it: Enhance customer service efficiency with intelligent chatbots  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Chatbase](https://www.chatbase.com)  
+- Category: Chatbot / Conversational Assistant  
+- Tags: chatbot, AI, customer service, automation, interaction, support, virtual assistant, communication

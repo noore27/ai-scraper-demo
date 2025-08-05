@@ -1,0 +1,32 @@
+{
+  "url": "https://library.bu.edu/gen-ai/comparing-gen-ai-tools",
+  "title": "Comparing Generative AI Tools - Generative AI Tools for Students - Research at Boston University",
+  "paragraphs": [
+    "Generative AI tools and Large Language Models (LLMs) are changing how we write, research, and analyze information. These tools support brainstorming, content creation, summarization, and even real-time fact-checking. This page will help you compare popular tools, understand their key features, and choose the right one for your needs.",
+    "What Are Grounded vs. Non-Grounded Tools?Generative AI tools can be classified into two main categories: grounded and non-grounded, based on how they access data:",
+    "Non-Grounded Tools:These tools generate responses based only on their pre-existing training data. Theydo not access live or external sourcesand are best for tasks involving creativity or general knowledge.",
+    "Grounded Tools:Also known as retrieval-augmented or web-connected tools, these models supplement their training data with real-time, external sources. This makes them ideal for producing up-to-date, fact-checked, and referenceable responses.",
+    "Best for:Research, fact-checking, analyzing current events.",
+    "Examples:ChatGPT Plus (GPT-4)(Paid),Perplexity AI(Free & Paid),Microsoft Copilot(Free & Paid),Gemini(Free & Paid)",
+    "Quick Tip:Use grounded tools when you needaccuracy and up-to-date information. Use non-grounded tools when you needcreative output or exploratory writing.",
+    "How to Choose the Right Tool for Your TaskMatch your task to the most effective tool using this guide:",
+    "Brainstorming or Drafting Ideas: Use non-grounded tools likeChatGPTorClaudeto generate ideas, outlines, or drafts. For help generating a research paper topic, visit:Generating Research Paper Topics with ChatGPT",
+    "Finding Current Facts or Sources: Use grounded tools likePerplexityorGeminifor real-time data with citations.",
+    "Summarizing Documents or Notes: TryNotebookLMorScite AI Assistantto summarize uploads, organize notes, or create study guides.",
+    "Here’s a side-by-side comparison of popular tools:",
+    "AI Disclaimer: Always verify information provided by AI tools, especially for academic work. Even grounded tools can cite low-quality sources or hallucinate content.",
+    "Helpful LLM-Based Tools for Research & Note Management",
+    "These tools go beyond chat and help you work more effectively with academic content:",
+    "Elicit:Search 175+ million research papers using semantic similarity to find relevant studies, even without perfect keyword matches.",
+    "Scite AI Assistant:Ask research questions in plain language and receive answers with real-time references.",
+    "Inciteful:Visualize networks of related academic papers and discover citation paths.",
+    "Explainpaper:Upload academic PDFs and get simplified explanations of complex sections.",
+    "Petal:Use AI to summarize, highlight, and manage insights from your research.",
+    "Pro Tips for Using Generative AI Tools",
+    "AI tools evolve quickly. These resources can help you stay up to date:",
+    "Available Through BU",
+    "New York Times - Artificial IntelligenceFree with yourBU account— includes expert coverage on AI trends and impacts.",
+    "Top AI Newsletters & Industry Updates",
+    "YouTube Channels"
+  ]
+}

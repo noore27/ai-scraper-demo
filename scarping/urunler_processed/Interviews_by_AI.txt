@@ -1,0 +1,15 @@
+- Title: Interviews by AI  
+- What it does: Simulates job interviews and provides feedback  
+- Pros:
+  - Realistic interview practice
+  - Provides feedback on responses
+- Cons:
+  - Suggested answers may lack personal relevance
+- Who it's for: Job seekers, interviewees  
+- Who it's not for: Users not preparing for interviews  
+- Why buy it: Enhances interview skills with realistic practice  
+- Pricing: Free  
+- Access type: Closed source  
+- Registration/Purchase link: [Interviews by AI](https://interviewsby.ai)  
+- Category: Education Assistant  
+- Tags: interview, AI, practice, job, feedback, preparation, skills, training

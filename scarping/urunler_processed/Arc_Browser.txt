@@ -1,0 +1,19 @@
+- Title: Arc Browser  
+- What it does: AI-powered browser with innovative features for managing tabs and bookmarks  
+- Pros:
+  - Vertical sidebar for bookmarks and tabs
+  - Split-view windows for multitasking
+  - Centralized library for easy access to files
+- Cons:
+  - Learning curve with new UI
+  - No built-in ad blocker
+- Who it's for: Users needing innovative browser features for productivity  
+- Who it's not for: Users preferring traditional browser layouts  
+- Why buy it: Enhance productivity with innovative browser features  
+- Pricing: Free  
+- Access type: Closed source  
+- Registration/Purchase link: [Arc Browser](https://arc.net/)  
+- Category: Web Design Tool  
+- Tags: AI, browser, tabs, bookmarks, multitasking, productivity, UI, innovation
+
+iconphoto: https://arc.net/favicon.png

@@ -1,0 +1,19 @@
+- Title: Perplexity  
+- What it does: AI productivity tool for online research with source citations  
+- Pros:
+  - Provides sources and citations for information
+  - Built-in fact-checking
+  - Ad-free interface
+- Cons:
+  - Responses can be too concise for complex queries
+  - Free version lacks access to advanced language models
+- Who it's for: Researchers needing reliable information with citations  
+- Who it's not for: Users needing detailed and nuanced responses  
+- Why buy it: Reliable research tool with source citations and fact-checking  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Perplexity](https://www.perplexity.ai/)  
+- Category: Data Analysis Tool  
+- Tags: AI, research, citations, fact-checking, ad-free, information, productivity, online search
+
+iconphoto: https://www.perplexity.ai/favicon.ico

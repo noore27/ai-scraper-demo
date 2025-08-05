@@ -1,0 +1,16 @@
+- Title: Tidio  
+- What it does: Deploys automated sales and customer service agents  
+- Pros:
+  - Enhances customer engagement
+  - Automates sales and support tasks
+  - Easy to set up and use
+- Cons:
+  - May require customization for specific business needs
+- Who it's for: Customer service teams, sales teams, small business owners  
+- Who it's not for: Businesses without customer interaction needs  
+- Why buy it: Boosts sales and support efficiency with AI agents  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Tidio](https://www.tidio.com)  
+- Category: Chatbot / Conversational Assistant  
+- Tags: chatbot, AI, sales, customer service, automation, Tidio, engagement, support

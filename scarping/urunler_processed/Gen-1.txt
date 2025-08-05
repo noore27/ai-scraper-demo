@@ -1,0 +1,18 @@
+- Title: Gen-1  
+- What it does: Creates videos from text prompts and existing videos  
+- Pros:
+  - Transforms existing videos with text-based edits
+  - Cloud-based for easy access
+- Cons:
+  - Requires internet connection
+  - May need specific prompts for best results
+- Who it's for: Video editors, marketers, content creators  
+- Who it's not for: Users needing offline video editing solutions  
+- Why buy it: Innovate video content with AI-driven edits  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Runway Gen-1](https://runwayml.com/gen1/)  
+- Category: Video Generator  
+- Tags: AI, video editing, text-to-video, creativity, content, animation, multimedia, cloud-based
+
+iconphoto: https://runwayml.com/icon.png?354f8c2b5139d556

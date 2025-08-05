@@ -1,0 +1,17 @@
+- Title: Hypotenuse AI  
+- What it does: Generates SEO-optimized content reflecting a user's brand and voice.  
+- Pros:
+  - API integrations with platforms like Shopify and WordPress
+  - Bulk content creation feature
+  - SEO and plagiarism tools
+- Cons:
+  - May require technical setup for API use
+  - Subscription required for full features
+- Who it's for: Businesses, marketers, content creators  
+- Who it's not for: Users not needing SEO or bulk content generation  
+- Why buy it: Efficiently produces branded, SEO-friendly content  
+- Pricing: Paid  
+- Access type: API  
+- Registration/Purchase link: [Hypotenuse AI](https://www.hypotenuse.ai)  
+- Category: Writing & Language Checking  
+- Tags: AI, writing, content, SEO, brand, API, generation, marketing

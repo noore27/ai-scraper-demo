@@ -1,0 +1,18 @@
+- Title: Krisp  
+- What it does: Removes background noise from calls in real-time  
+- Pros:
+  - Enhances call clarity
+  - Works with various conferencing apps
+- Cons:
+  - Limited to audio noise cancellation
+  - May require subscription for full features
+- Who it's for: Remote workers, call center agents, business professionals  
+- Who it's not for: Users needing video noise reduction  
+- Why buy it: Ensure clear communication in any environment  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Krisp](https://krisp.ai/)  
+- Category: Audio Generator  
+- Tags: AI, noise cancellation, audio, calls, conferencing, clarity, communication, productivity
+
+iconphoto: https://krisp.ai/wp-content/uploads/2023/12/cropped-favicon-1-32x32.png

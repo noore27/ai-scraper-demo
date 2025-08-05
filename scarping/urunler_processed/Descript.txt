@@ -1,0 +1,16 @@
+- Title: Descript  
+- What it does: Simplifies audio and video editing with AI-driven tools  
+- Pros:
+  - Accurate transcription technology
+  - Text-based editing for ease of use
+  - Automatic removal of filler words and pauses
+- Cons:
+  - May not suit users needing advanced editing features
+- Who it's for: Creators seeking accessible audio and video editing  
+- Who it's not for: Professional editors needing advanced tools  
+- Why buy it: Makes professional-caliber editing accessible to all  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Descript](https://www.descript.com)  
+- Category: Audio Generator  
+- Tags: AI, audio editing, video editing, transcription, media, content creation, accessibility, ease of use

@@ -1,0 +1,19 @@
+- Title: ChatGPT  
+- What it does: Conversational interface for generating text responses  
+- Pros:
+  - Generates text in various forms including prose, poetry, and code
+  - Free access as a research preview
+  - Versatile for multiple use cases
+- Cons:
+  - May produce inaccurate or nonsensical responses
+  - Limited to text-based interactions
+- Who it's for: Writers, developers, educators, anyone needing text generation  
+- Who it's not for: Users needing non-text outputs like images or audio  
+- Why buy it: Experience cutting-edge AI text generation for free  
+- Pricing: Free  
+- Access type: Closed source  
+- Registration/Purchase link: [OpenAI ChatGPT](https://chat.openai.com/)  
+- Category: Chatbot / Conversational Assistant  
+- Tags: AI, text generation, chatbot, OpenAI, language model, conversation, writing, automation
+
+iconphoto: https://chat.openai.com/favicon.ico

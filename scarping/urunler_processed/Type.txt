@@ -1,0 +1,17 @@
+- Title: Type  
+- What it does: Uses AI to assist in writing content in a user's unique style  
+- Pros:
+  - Customizable writing style
+  - Simple interface
+  - Includes templates for various content types
+- Cons:
+  - Requires initial setup for style training
+  - May need post-editing for human-like quality
+- Who it's for: Writers, content creators, marketers  
+- Who it's not for: Users not involved in content creation  
+- Why buy it: Streamlines content creation with personalized AI assistance  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Type](https://type.ai)  
+- Category: Writing & Language Checking  
+- Tags: writing, AI, content creation, Type, productivity, templates, style, assistance

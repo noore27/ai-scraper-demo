@@ -1,0 +1,17 @@
+- Title: Zoom With AI Companion  
+- What it does: Automates meeting summaries and follow-ups, allowing focus on discussions.  
+- Pros:
+  - Automated call summaries and follow-ups
+  - Reduces need for manual note-taking
+  - Enhances meeting productivity
+- Cons:
+  - Requires a paid subscription
+  - Limited to Zoom platform
+- Who it's for: Professionals using Zoom for frequent meetings.  
+- Who it's not for: Users not using Zoom or preferring manual notes.  
+- Why buy it: Increases meeting efficiency with automated summaries and action points.  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [https://zoom.us](https://zoom.us)  
+- Category: Meeting / Note-taking Tool  
+- Tags: Zoom, meetings, productivity, AI, summaries, follow-ups, automation, virtual meetings

@@ -1,0 +1,16 @@
+- Title: Freshdesk Freddy AI Copilot  
+- What it does: Provides AI-powered customer service assistance  
+- Pros:
+  - 24/7 customer support with AI
+  - Sentiment analysis for drafting FAQs
+  - SME-friendly pricing
+- Cons:
+  - May require integration with existing systems
+- Who it's for: Customer service teams, small to medium enterprises  
+- Who it's not for: Businesses without customer service needs  
+- Why buy it: Enhances customer service efficiency with AI  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Freshdesk](https://freshdesk.com)  
+- Category: Chatbot / Conversational Assistant  
+- Tags: customer service, AI, chatbot, automation, support, small business, sentiment analysis, FAQs

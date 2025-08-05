@@ -1,0 +1,18 @@
+- Title: Looka  
+- What it does: Creates unique logos and branding materials with AI  
+- Pros:
+  - Easy to use for non-designers
+  - Customizable branding options
+- Cons:
+  - Limited to logo and branding design
+  - May require purchase for high-resolution files
+- Who it's for: Small business owners, entrepreneurs, startups  
+- Who it's not for: Large companies needing comprehensive branding strategies  
+- Why buy it: Effortlessly create professional logos and branding  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Looka](https://looka.com/)  
+- Category: Marketing Tool  
+- Tags: AI, logo design, branding, marketing, creativity, business, design, automation
+
+iconphoto: https://looka.com/favicon.ico

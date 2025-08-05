@@ -1,0 +1,17 @@
+- Title: Slidesgo  
+- What it does: AI-powered presentation deck generation  
+- Pros:
+  - Generates polished slides from topics or PDFs
+  - Matching visuals included
+  - Saves time on presentation creation
+- Cons:
+  - Limited use in free version
+  - May not suit highly customized presentations
+- Who it's for: Educators, marketers, professionals needing presentations  
+- Who it's not for: Users needing highly customized or unique presentations  
+- Why buy it: Quickly create professional presentations with AI assistance  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Slidesgo](https://www.slidesgo.com)  
+- Category: Presentation/Slides Tool  
+- Tags: presentation, slides, AI, creation, design, visuals, education, marketing

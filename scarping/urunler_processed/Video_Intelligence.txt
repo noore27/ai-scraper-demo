@@ -1,0 +1,19 @@
+- Title: Video Intelligence  
+- What it does: Analyzes video content to identify and label metadata such as faces, logos, and text.  
+- Pros:
+  - Free for the first 1,000 minutes per month
+  - Supports a wide range of video analysis features
+  - Easy integration with applications
+- Cons:
+  - Limited to time duration per month
+  - May require technical expertise for integration
+- Who it's for: Developers needing video analysis capabilities in applications  
+- Who it's not for: Non-technical users or those needing high-volume processing  
+- Why buy it: Comprehensive video analysis features for free within limits  
+- Pricing: Freemium  
+- Access type: API  
+- Registration/Purchase link: [Video Intelligence](https://cloud.google.com/video-intelligence)  
+- Category: Video Generator  
+- Tags: video, analysis, detection, Google, API, free, freemium, intelligence
+
+iconphoto: https://www.gstatic.com/devrel-devsite/prod/vfbd11e784c22f4aaa184963b528a22b42504e1842229d6f6f6b59838a38023ff/cloud/images/favicons/onecloud/favicon.ico

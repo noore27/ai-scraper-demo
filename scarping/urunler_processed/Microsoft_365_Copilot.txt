@@ -1,0 +1,18 @@
+- Title: Microsoft 365 Copilot  
+- What it does: Adds AI assistance to Microsoft Office tools for productivity  
+- Pros:
+  - Integrates with popular Office tools
+  - Automates tasks with natural language prompts
+  - Enhances productivity and collaboration
+- Cons:
+  - Requires Microsoft 365 subscription
+- Who it's for: Office workers, small business teams, productivity enthusiasts  
+- Who it's not for: Non-Microsoft Office users  
+- Why buy it: Boosts productivity with AI-enhanced Office tools  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Microsoft 365](https://www.microsoft.com/microsoft-365)  
+- Category: Virtual Assistant / Personal Assistant  
+- Tags: Microsoft, Office, productivity, AI, automation, collaboration, small business, tools
+
+iconphoto: https://www.microsoft.com/favicon.ico

@@ -1,0 +1,17 @@
+- Title: Socratic  
+- What it does: Assists students with visual explanations and guides to resources.  
+- Pros:
+  - Supports multiple platforms
+  - Voice support for questions
+  - Google AI integration
+- Cons:
+  - Limited to educational use
+  - May require internet access for full functionality
+- Who it's for: Students, educators, learners  
+- Who it's not for: Users not involved in education or learning  
+- Why buy it: Enhances learning with AI-powered explanations and resources  
+- Pricing: Free  
+- Access type: Closed source  
+- Registration/Purchase link: [Socratic](https://socratic.org)  
+- Category: Education Assistant  
+- Tags: AI, education, learning, students, resources, explanations, Google, assistant

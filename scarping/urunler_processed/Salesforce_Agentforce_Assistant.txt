@@ -1,0 +1,16 @@
+- Title: Salesforce Agentforce Assistant  
+- What it does: AI-powered CRM assistant for customer data insights  
+- Pros:
+  - In-depth customer data analysis
+  - Crafts sales emails and updates records
+  - Identifies business opportunities
+- Cons:
+  - Requires Salesforce ecosystem integration
+- Who it's for: Sales teams, CRM managers, business analysts  
+- Who it's not for: Businesses not using Salesforce  
+- Why buy it: Leverages AI for enhanced CRM insights and efficiency  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Salesforce](https://www.salesforce.com)  
+- Category: CRM / Customer Management  
+- Tags: CRM, AI, sales, customer data, insights, Salesforce, business, automation

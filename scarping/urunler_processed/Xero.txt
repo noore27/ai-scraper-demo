@@ -1,0 +1,16 @@
+- Title: Xero  
+- What it does: Provides AI-powered accounting for small businesses  
+- Pros:
+  - Low-price plan for small businesses
+  - Automates accounting tasks
+  - Offers financial insights
+- Cons:
+  - Limited to small business needs
+- Who it's for: Small business owners, accountants, finance teams  
+- Who it's not for: Large enterprises with complex accounting needs  
+- Why buy it: Simplifies accounting with AI-powered tools  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Xero](https://www.xero.com)  
+- Category: Finance & Accounting Tool  
+- Tags: accounting, AI, Xero, automation, small business, finance, insights, bookkeeping

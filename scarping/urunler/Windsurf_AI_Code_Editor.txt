@@ -1,0 +1,16 @@
+- Title: Windsurf AI Code Editor  
+- What it does: AI-assisted code editor for efficient programming  
+- Pros:
+  - Built on VS Code
+  - Access to entire codebase
+  - Reduces debugging time
+- Cons:
+  - Similar to Cursor, may not offer unique features
+- Who it's for: Developers looking for AI-enhanced coding tools  
+- Who it's not for: Non-coders or those not using VS Code  
+- Why buy it: Improves coding speed and efficiency with AI support  
+- Pricing: Free  
+- Access type: Closed source  
+- Registration/Purchase link: [Windsurf](https://www.windsurf.ai)  
+- Category: Coding Assistant  
+- Tags: coding, AI, development, VS Code, LLM, debugging, efficiency, integration

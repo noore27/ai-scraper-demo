@@ -1,0 +1,17 @@
+- Title: Reclaim  
+- What it does: Smart calendar assistant for time management  
+- Pros:
+  - Learns user priorities
+  - Automatically schedules focus time and breaks
+  - Enhances productivity
+- Cons:
+  - May require adjustment period
+  - Subscription cost for full features
+- Who it's for: Professionals, teams needing better time management  
+- Who it's not for: Users with simple scheduling needs  
+- Why buy it: Optimize your schedule for maximum productivity  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Reclaim](https://www.reclaim.ai)  
+- Category: Virtual Assistant / Personal Assistant  
+- Tags: calendar, scheduling, productivity, time management, AI, automation, focus, planning

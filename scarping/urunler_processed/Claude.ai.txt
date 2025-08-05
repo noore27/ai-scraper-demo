@@ -1,0 +1,17 @@
+- Title: Claude.ai  
+- What it does: General-purpose generative AI tool for developing applications without coding  
+- Pros:
+  - Generates required files and provides installation instructions
+  - Offers comprehensive deployment guidance
+  - Suitable for non-technical users
+- Cons:
+  - May produce errors that require manual fixes
+  - Styling issues may arise
+- Who it's for: Non-technical users, developers looking for quick prototyping  
+- Who it's not for: Users needing highly technical or complex solutions  
+- Why buy it: Simplifies app development without coding expertise  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [claude.ai](https://claude.ai)  
+- Category: Coding Assistant  
+- Tags: AI, coding, development, app, generative, non-technical, deployment, prototyping

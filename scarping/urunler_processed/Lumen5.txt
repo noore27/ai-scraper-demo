@@ -1,0 +1,18 @@
+- Title: Lumen5  
+- What it does: Simplifies video creation with AI  
+- Pros:
+  - Easy drag-and-drop interface
+  - Suitable for marketing and educational content
+- Cons:
+  - Limited customization compared to professional video editing software
+  - May require subscription for full features
+- Who it's for: Marketers, educators, small business owners  
+- Who it's not for: Professional filmmakers needing advanced editing tools  
+- Why buy it: Create engaging videos quickly without technical skills  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Lumen5](https://www.lumen5.com/)  
+- Category: Video Generator  
+- Tags: AI, video creation, marketing, education, content, drag-and-drop, automation, multimedia
+
+iconphoto: https://storage.googleapis.com/lumen5-site-images/favicon/2025/favicon.ico

@@ -1,0 +1,17 @@
+- Title: Consensus  
+- What it does: Searches research papers to extract insights and summaries.  
+- Pros:
+  - Extensive scientific coverage
+  - Credible, source-cited results
+  - Instant analysis of data
+- Cons:
+  - Limited to research paper searches
+  - Subscription needed for full features
+- Who it's for: Academics, researchers, professionals  
+- Who it's not for: Users not involved in research or academic work  
+- Why buy it: Provides quick, credible insights from scientific papers  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Consensus](https://consensus.app)  
+- Category: Data Analysis Tool  
+- Tags: AI, research, papers, insights, analysis, academic, science, data

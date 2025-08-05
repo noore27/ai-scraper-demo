@@ -1,0 +1,17 @@
+- Title: Firebase Studio  
+- What it does: Allows users to prototype, build, deploy, and run full-stack AI apps directly from the browser.  
+- Pros:
+  - Free during preview with 3 workspaces
+  - Supports full-stack development
+  - Browser-based for easy access
+- Cons:
+  - Limited to preview phase
+  - May have limited features compared to full release
+- Who it's for: Developers looking to quickly prototype and deploy AI applications  
+- Who it's not for: Users needing a stable, full-featured development environment  
+- Why buy it: Quick and easy prototyping of AI apps for free during preview  
+- Pricing: Free  
+- Access type: Closed source  
+- Registration/Purchase link: [Firebase Studio](https://firebase.google.com)  
+- Category: Web Design Tool  
+- Tags: AI, development, prototyping, Firebase, Google, free, preview, full-stack

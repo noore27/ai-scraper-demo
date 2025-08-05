@@ -1,0 +1,16 @@
+- Title: Canva  
+- What it does: Democratizes graphic design with AI-enhanced tools  
+- Pros:
+  - Design template recommendations for brand consistency
+  - Automated image processing tools
+  - Text-to-image generation for custom visuals
+- Cons:
+  - May not suit users needing highly customized designs
+- Who it's for: Businesses seeking professional-quality graphics  
+- Who it's not for: Professional designers needing advanced tools  
+- Why buy it: Enables efficient production of professional-quality graphics  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Canva](https://www.canva.com)  
+- Category: Image Editing  
+- Tags: AI, graphic design, templates, image processing, visuals, branding, creativity, accessibility

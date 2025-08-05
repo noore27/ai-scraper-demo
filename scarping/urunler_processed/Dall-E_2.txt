@@ -1,0 +1,18 @@
+- Title: Dall-E 2  
+- What it does: Transforms text prompts into images  
+- Pros:
+  - Creates diverse image types from text
+  - High-quality and creative outputs
+- Cons:
+  - Limited access through proprietary cloud portal
+  - May require specific prompts for best results
+- Who it's for: Designers, marketers, content creators  
+- Who it's not for: Users needing physical art creation tools  
+- Why buy it: Generate unique images effortlessly from text  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [OpenAI Dall-E 2](https://openai.com/dall-e-2)  
+- Category: Image Generator  
+- Tags: AI, image generation, OpenAI, creativity, design, art, graphics, automation
+
+iconphoto: https://openai.com/favicon.ico

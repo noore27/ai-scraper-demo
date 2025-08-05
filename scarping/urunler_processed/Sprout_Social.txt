@@ -1,0 +1,16 @@
+- Title: Sprout Social  
+- What it does: Automates social media listening and post drafting  
+- Pros:
+  - Surfaces social media trends
+  - Drafts effective posts
+  - Enhances social media strategy
+- Cons:
+  - May require integration with existing social media tools
+- Who it's for: Social media managers, marketers, small business owners  
+- Who it's not for: Individuals not using social media for business  
+- Why buy it: Optimizes social media strategy with AI automation  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Sprout Social](https://sproutsocial.com)  
+- Category: Social Media Manager  
+- Tags: social media, AI, automation, trends, posts, Sprout Social, strategy, marketing

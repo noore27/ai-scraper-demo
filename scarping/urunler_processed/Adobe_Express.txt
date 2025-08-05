@@ -1,0 +1,16 @@
+- Title: Adobe Express  
+- What it does: Simplifies creation of marketing materials and assets, including videos  
+- Pros:
+  - Powered by Adobe's proprietary Firefly AI engine
+  - Trained on data owned by Adobe, reducing copyright issues
+  - User-friendly for creating marketing content
+- Cons:
+  - Limited features compared to the full Adobe suite
+- Who it's for: Small business owners, marketers, content creators  
+- Who it's not for: Large enterprises needing comprehensive Adobe suite features  
+- Why buy it: Streamlines marketing content creation with AI-powered tools  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Adobe Express](https://www.adobe.com/express)  
+- Category: Marketing Tool  
+- Tags: Adobe, marketing, video, content creation, AI, Firefly, small business, design

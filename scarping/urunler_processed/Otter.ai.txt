@@ -1,0 +1,17 @@
+- Title: Otter.ai  
+- What it does: Transcribes audio recordings into text  
+- Pros:
+  - Generally accurate transcription
+  - Useful for recording interviews and meetings
+- Cons:
+  - Glitchy and unreliable at times
+  - Privacy concerns with default settings
+  - Limited to 90-minute transcriptions
+- Who it's for: Professionals needing transcription services for meetings and interviews  
+- Who it's not for: Users requiring seamless and private transcription solutions  
+- Why buy it: Efficiently transcribe audio to text for documentation  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Otter.ai](https://otter.ai)  
+- Category: Meeting / Note-taking Tool  
+- Tags: transcription, audio, meetings, AI, documentation, interviews, recording, text

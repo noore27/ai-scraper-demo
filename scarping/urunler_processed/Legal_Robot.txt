@@ -1,0 +1,16 @@
+- Title: Legal Robot  
+- What it does: Translates legal jargon into plain language  
+- Pros:
+  - Simplifies complex legal documents
+  - Useful for both laypeople and professionals
+- Cons:
+  - Limited to legal text translation
+  - May not cover all legal nuances
+- Who it's for: Legal professionals, individuals dealing with legal documents  
+- Who it's not for: Users needing non-legal document editing  
+- Why buy it: Understand legal documents without a law degree  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Legal Robot](https://www.legalrobot.com/)  
+- Category: Writing & Language Checking  
+- Tags: AI, legal, translation, documents, language, automation, contracts, plain language

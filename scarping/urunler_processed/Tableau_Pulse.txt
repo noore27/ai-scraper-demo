@@ -1,0 +1,16 @@
+- Title: Tableau Pulse  
+- What it does: Simplifies data analytics for smaller businesses  
+- Pros:
+  - Accessible to non-data experts
+  - Provides valuable business insights
+  - Tailored for smaller organizations
+- Cons:
+  - May require integration with existing data systems
+- Who it's for: Small business owners, data analysts, decision-makers  
+- Who it's not for: Large enterprises with complex data needs  
+- Why buy it: Democratizes data analytics with AI-powered insights  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Tableau](https://www.tableau.com)  
+- Category: Data Analysis Tool  
+- Tags: data, analytics, AI, Tableau, insights, small business, analysis, visualization

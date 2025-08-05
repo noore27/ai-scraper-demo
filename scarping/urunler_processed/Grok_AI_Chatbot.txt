@@ -1,0 +1,18 @@
+- Title: Grok AI Chatbot  
+- What it does: AI chatbot for text, web, and image generation  
+- Pros:
+  - Access to X (Twitter) platform
+  - Less restricted prompts
+  - Versatile content generation
+- Cons:
+  - Limited to X platform users
+- Who it's for: Users seeking a versatile chatbot with fewer restrictions  
+- Who it's not for: Users not active on X (Twitter)  
+- Why buy it: Offers a wide range of content generation with fewer limitations  
+- Pricing: Free  
+- Access type: Closed source  
+- Registration/Purchase link: [Grok](https://www.x.ai/grok)  
+- Category: Chatbot / Conversational Assistant  
+- Tags: chatbot, AI, X, Twitter, content generation, LLM, versatile, unrestricted
+
+iconphoto: https://www.x.ai/favicon.ico

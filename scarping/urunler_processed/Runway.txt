@@ -1,0 +1,17 @@
+- Title: Runway  
+- What it does: Provides AI tools for creative tasks like video editing and image generation.  
+- Pros:
+  - Generative models for diverse content creation
+  - Video editing tools with AI enhancements
+  - Plugin integrations for seamless workflow
+- Cons:
+  - May require learning curve for advanced features
+  - Subscription needed for full features
+- Who it's for: Artists, designers, video editors  
+- Who it's not for: Users not involved in creative content production  
+- Why buy it: Enhances creative projects with powerful AI tools  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Runway](https://runwayml.com)  
+- Category: Video Generator  
+- Tags: AI, video, editing, image, generation, creative, design, content

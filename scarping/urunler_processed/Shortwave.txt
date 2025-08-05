@@ -1,0 +1,17 @@
+- Title: Shortwave  
+- What it does: AI-enhanced Gmail replacement for streamlined email  
+- Pros:
+  - Smart AI summaries and bundles
+  - Predictive typing and deep search
+  - Enhances email productivity
+- Cons:
+  - Subscription cost for full features
+  - May require adjustment from traditional email clients
+- Who it's for: Professionals, teams needing efficient email management  
+- Who it's not for: Users satisfied with current email solutions  
+- Why buy it: Streamline email communication with AI enhancements  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Shortwave](https://www.shortwave.com)  
+- Category: Email Assistant  
+- Tags: email, AI, productivity, communication, management, automation, summaries, search

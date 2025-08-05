@@ -1,0 +1,16 @@
+- Title: Timely  
+- What it does: Automatically tracks time and generates insights for better time management.  
+- Pros:
+  - Automatic time tracking
+  - Intuitive user interface
+  - Smart algorithms for insights
+- Cons:
+  - May require initial setup to customize tracking  
+- Who it's for: Agencies and software companies needing accurate time data  
+- Who it's not for: Individuals who prefer manual time logging  
+- Why buy it: Enhances focus and decision-making with accurate time tracking  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [timelyapp.com](https://timelyapp.com)  
+- Category: Automation & Integration  
+- Tags: time tracking, automation, productivity, insights, agencies, software, focus, decision-making

@@ -1,0 +1,19 @@
+- Title: Speech-to-Text  
+- What it does: Converts speech into text using domain-specific models for improved accuracy.  
+- Pros:
+  - Free for the first 60 minutes per month
+  - Supports various audio input methods
+  - High accuracy with domain-specific models
+- Cons:
+  - Limited to time duration per month
+  - May require technical setup
+- Who it's for: Developers needing speech recognition capabilities in applications  
+- Who it's not for: Users needing high-volume or non-English speech recognition  
+- Why buy it: Accurate speech-to-text conversion for free within limits  
+- Pricing: Freemium  
+- Access type: API  
+- Registration/Purchase link: [Speech-to-Text](https://cloud.google.com/speech-to-text)  
+- Category: Audio Generator  
+- Tags: speech, text, conversion, Google, API, free, freemium, recognition
+
+iconphoto: https://www.gstatic.com/devrel-devsite/prod/vfbd11e784c22f4aaa184963b528a22b42504e1842229d6f6f6b59838a38023ff/cloud/images/favicons/onecloud/favicon.ico

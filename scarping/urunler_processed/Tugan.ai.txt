@@ -1,0 +1,17 @@
+- Title: Tugan.ai  
+- What it does: Transforms content like YouTube videos or articles into high-quality marketing material.  
+- Pros:
+  - Simplifies content creation for marketing purposes.
+  - Eliminates the need for extensive manual writing and editing.
+  - Enhances content quality and engagement.
+- Cons:
+  - May require a subscription for full features.
+  - Limited to marketing content transformation.
+- Who it's for: Entrepreneurs, marketers, content creators.  
+- Who it's not for: Users not focused on marketing content.  
+- Why buy it: Effortlessly create standout marketing content from existing materials.  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [tugan.ai](https://www.tugan.ai)  
+- Category: Marketing Tool  
+- Tags: AI, marketing, content, transformation, automation, engagement, writing, editing

@@ -1,0 +1,16 @@
+- Title: RescueTime  
+- What it does: Tracks digital activities and provides productivity insights.  
+- Pros:
+  - Monitors digital activities
+  - Provides insights
+  - Assists with focus and goal tracking
+- Cons:
+  - May require user discipline to act on insights  
+- Who it's for: Individuals seeking to improve productivity and time management  
+- Who it's not for: Users not interested in digital activity tracking  
+- Why buy it: Enhances awareness and productivity through activity insights  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [rescuetime.com](https://www.rescuetime.com)  
+- Category: Automation & Integration  
+- Tags: productivity, time tracking, insights, focus, goals, digital activities, awareness, monitoring

@@ -1,0 +1,16 @@
+- Title: Clockwise  
+- What it does: Manages complex agendas and resolves schedule conflicts for teams.  
+- Pros:
+  - Handles complex agendas
+  - Resolves schedule conflicts
+  - Keeps team members on track
+- Cons:
+  - May not suit small teams with simple schedules  
+- Who it's for: Teams needing advanced calendar management  
+- Who it's not for: Small teams with straightforward scheduling  
+- Why buy it: Optimizes team schedules and reduces meeting conflicts  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [getclockwise.com](https://www.getclockwise.com)  
+- Category: Meeting / Note-taking Tool  
+- Tags: calendar, scheduling, team management, productivity, conflict resolution, agenda, meetings, optimization

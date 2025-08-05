@@ -1,0 +1,66 @@
+# 🔍 AI Tools Scraper & Directory Website (Demo)
+
+> ⚠️ This project was developed as a **custom software solution** for a private client and is **commercially licensed**.  
+> As such, approximately 70% of the codebase has been intentionally removed for this public repository.  
+> Only a few non-functional code samples and folder structures are included here for demonstration purposes.
+
+---
+
+## 🧠 Project Overview
+
+This project consists of **two main stages**:
+
+---
+
+### 1. 🔎 Scraping & AI-Powered Content Generation
+
+- The backend application performs Google searches to discover and collect data about **AI tools**.
+- From the results, it filters out the most relevant tools and generates detailed SEO-friendly content for each, including:
+  - Tool description
+  - Key advantages and disadvantages
+  - Target audience
+  - Suggested categories and tags
+  - Marketing-oriented metadata
+- The generated content is then sent via **API** to the frontend for display.
+
+---
+
+### 2. 🖥️ AI Tool Directory Website (Built with Next.js)
+
+- A clean, user-friendly web directory built with **Next.js** receives and displays the tools.
+- Users can:
+  - Browse and filter tools by category or feature
+  - Access detailed pages for each AI tool
+  - Click through to each tool’s official website
+
+#### 🛠️ Admin Panel Functionality
+- The platform is future-proofed to allow the admin to **add or update affiliate links** for any tool.
+- This enables monetization by dynamically injecting affiliate URLs later on without changing the core content.
+
+---
+
+## 🧪 What This Demo Contains
+
+This repository includes:
+
+- Project folder structure
+- A sample scraping function (simplified)
+- An example API endpoint (read-only)
+- A minimal Next.js page to demonstrate structure
+- A basic content template showing how descriptions might be generated
+
+---
+
+## 📌 Important Notes
+
+- The code in this repository is **not functional** and is intended for **portfolio or presentation purposes only**.
+- The actual business logic, database queries, AI content generation, and scraping routines have been removed.
+- All rights are reserved. Unauthorized use, distribution, or reproduction of the full codebase is strictly prohibited.
+
+---
+
+## 📜 License
+
+This repository is a **limited demonstration version**.  
+All content is protected and may not be used for commercial or production purposes without explicit permission.  
+© [Your Name] – 2025

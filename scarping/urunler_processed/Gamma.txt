@@ -1,0 +1,19 @@
+- Title: Gamma  
+- What it does: AI-powered tool for creating presentations, documents, and web pages  
+- Pros:
+  - Generates full-fledged websites or presentations quickly
+  - Customization options are intuitive
+  - Embeds gifs, videos, charts, and websites
+- Cons:
+  - AI-generated content may lack nuance
+  - No desktop application, requires internet access
+- Who it's for: Users needing quick drafts and mock-ups  
+- Who it's not for: Users needing detailed and nuanced content  
+- Why buy it: Create engaging presentations and documents quickly  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Gamma](https://gamma.app/)  
+- Category: Presentation/Slides Tool  
+- Tags: AI, presentations, documents, web pages, customization, embedding, quick drafts, mock-ups
+
+iconphoto: https://static.gamma.app/favicons/favicon_dark.svg

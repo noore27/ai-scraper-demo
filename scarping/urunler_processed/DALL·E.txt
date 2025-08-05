@@ -1,0 +1,19 @@
+- Title: DALL·E  
+- What it does: Generates images from text prompts  
+- Pros:
+  - Unique visuals from simple prompts
+  - Great for creative projects
+  - Supports various artistic styles
+- Cons:
+  - API usage costs can add up
+  - May not produce desired results every time
+- Who it's for: Designers, marketers, creatives needing unique visuals  
+- Who it's not for: Users needing precise, realistic images  
+- Why buy it: Boost creativity with AI-generated visuals  
+- Pricing: Paid  
+- Access type: API  
+- Registration/Purchase link: [DALL·E](https://openai.com/dall-e)  
+- Category: Image Generator  
+- Tags: image, AI, creation, design, creativity, visuals, art, graphics
+
+iconphoto: https://openai.com/favicon.ico

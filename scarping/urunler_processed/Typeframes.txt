@@ -1,0 +1,17 @@
+- Title: Typeframes  
+- What it does: Creates professional-quality videos using AI  
+- Pros:
+  - No need for expensive equipment or skills
+  - Automates video creation with animations and voiceovers
+  - Scalable video production
+- Cons:
+  - May not suit highly customized video needs
+  - Subscription cost may be high for small users
+- Who it's for: Marketers, educators, businesses needing video content  
+- Who it's not for: Professional videographers, users needing highly customized videos  
+- Why buy it: Easily create engaging videos without technical skills or equipment  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Typeframes](https://www.typeframes.com)  
+- Category: Video Generator  
+- Tags: video, AI, automation, creation, marketing, education, content, production

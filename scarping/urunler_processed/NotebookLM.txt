@@ -1,0 +1,19 @@
+- Title: NotebookLM  
+- What it does: Creates a personalized AI assistant that provides insights and audio overviews on uploaded data.  
+- Pros:
+  - Free during early testing phase
+  - Supports multiple data types (text, video, audio)
+  - Provides personalized insights
+- Cons:
+  - Still in early testing phase
+  - Limited to Google's ecosystem
+- Who it's for: Users looking for personalized AI insights and audio summaries  
+- Who it's not for: Users needing a mature, fully developed product  
+- Why buy it: Offers unique insights and audio summaries for free during testing phase  
+- Pricing: Free  
+- Access type: Closed source  
+- Registration/Purchase link: [NotebookLM](https://cloud.google.com/notebooklm)  
+- Category: Virtual Assistant / Personal Assistant  
+- Tags: AI, assistant, insights, audio, Google, free, testing, personalization
+
+iconphoto: https://www.gstatic.com/devrel-devsite/prod/vfbd11e784c22f4aaa184963b528a22b42504e1842229d6f6f6b59838a38023ff/cloud/images/favicons/onecloud/favicon.ico

@@ -1,0 +1,18 @@
+- Title: Aragon  
+- What it does: Generates AI-based professional headshots from selfies  
+- Pros:
+  - Saves time compared to traditional photoshoots
+  - Cost-effective alternative to hiring a professional photographer
+  - Quick turnaround time for receiving images
+- Cons:
+  - Results may not accurately represent the user
+  - Potential for unrealistic or bizarre image outputs
+  - Limited customization options for specific preferences
+- Who it's for: Individuals seeking quick and affordable professional headshots  
+- Who it's not for: Those requiring highly accurate or personalized images  
+- Why buy it: Skip the hassle and expense of traditional photoshoots for fast, professional-looking headshots  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Aragon](https://www.aragon.ai)  
+- Category: Image Generator  
+- Tags: headshots, photography, AI, selfies, professional, quick, affordable, image generation

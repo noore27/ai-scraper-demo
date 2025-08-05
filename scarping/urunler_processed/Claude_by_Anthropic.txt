@@ -1,0 +1,17 @@
+- Title: Claude by Anthropic  
+- What it does: AI assistant for solving coding problems  
+- Pros:
+  - Excels in coding problem-solving
+  - Alternative to standard GPT models
+- Cons:
+  - Cannot generate images
+- Who it's for: Developers needing coding assistance  
+- Who it's not for: Users needing image generation  
+- Why buy it: Superior coding problem-solving capabilities  
+- Pricing: Free  
+- Access type: API  
+- Registration/Purchase link: [Claude](https://www.anthropic.com/claude)  
+- Category: Coding Assistant  
+- Tags: AI, coding, assistant, problem-solving, LLM, Anthropic, development, efficient
+
+iconphoto: https://www.anthropic.com/favicon.ico

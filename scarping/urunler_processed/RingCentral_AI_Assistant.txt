@@ -1,0 +1,16 @@
+- Title: RingCentral AI Assistant  
+- What it does: Enhances workplace productivity with AI-driven communication tools  
+- Pros:
+  - Real-time note-taking and meeting recaps
+  - Smart composition for polished messages
+  - Saves an average of nine hours per employee monthly
+- Cons:
+  - May not capture all nuances in complex discussions
+- Who it's for: Professionals seeking to streamline communication tasks  
+- Who it's not for: Teams with minimal communication needs  
+- Why buy it: Improves communication quality and saves time  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [RingCentral AI Assistant](https://www.ringcentral.com)  
+- Category: Meeting / Note-taking Tool  
+- Tags: AI, productivity, communication, note-taking, meetings, efficiency, assistant, workplace

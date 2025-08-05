@@ -1,0 +1,15 @@
+- Title: Fliki  
+- What it does: Creates videos with AI-generated voice narration  
+- Pros:
+  - Saves on production costs
+  - Easy to use
+- Cons:
+  - Synthetic voice quality
+- Who it's for: Content creators, marketers, social media managers  
+- Who it's not for: Users needing high-quality voiceovers  
+- Why buy it: Cost-effective video creation tool  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Fliki](https://fliki.ai)  
+- Category: Video Generator  
+- Tags: video, AI, creation, content, narration, voice, social, media

@@ -1,0 +1,16 @@
+- Title: Otter  
+- What it does: Automated meeting assistant for note-taking and summaries  
+- Pros:
+  - Real-time note-taking
+  - Creates meeting summaries and action plans
+  - Enhances meeting productivity
+- Cons:
+  - May require integration with meeting platforms
+- Who it's for: Professionals, teams, meeting organizers  
+- Who it's not for: Individuals not attending meetings  
+- Why buy it: Boosts meeting productivity with automated notes  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Otter](https://otter.ai)  
+- Category: Meeting / Note-taking Tool  
+- Tags: meeting, notes, AI, automation, Otter, productivity, summaries, action plans

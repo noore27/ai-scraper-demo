@@ -1,0 +1,18 @@
+- Title: Cleanup.Pictures  
+- What it does: Retouches images by removing unwanted elements  
+- Pros:
+  - Easy to use for quick image fixes
+  - Effective in removing objects and defects
+- Cons:
+  - Limited to image retouching
+  - May not work perfectly on complex images
+- Who it's for: Photographers, designers, social media managers  
+- Who it's not for: Users needing comprehensive photo editing software  
+- Why buy it: Perfect your images with minimal effort  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Cleanup.Pictures](https://cleanup.pictures/)  
+- Category: Image Editing  
+- Tags: AI, image editing, retouching, photography, design, cleanup, automation, pictures
+
+iconphoto: https://cleanup.pictures/favicon.svg

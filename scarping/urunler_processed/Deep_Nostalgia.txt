@@ -1,0 +1,18 @@
+- Title: Deep Nostalgia  
+- What it does: Animates faces in historic photos  
+- Pros:
+  - Brings old photos to life
+  - Easy to use with impressive results
+- Cons:
+  - Limited to facial animations
+  - May not work well with low-quality images
+- Who it's for: Genealogists, historians, families  
+- Who it's not for: Users needing comprehensive photo editing tools  
+- Why buy it: Experience history in motion with animated photos  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [MyHeritage Deep Nostalgia](https://www.myheritage.com/deep-nostalgia)  
+- Category: Image Generator  
+- Tags: AI, photo animation, history, genealogy, family, creativity, images, nostalgia
+
+iconphoto: https://cf.mhcache.com/favicon.ico?v=3

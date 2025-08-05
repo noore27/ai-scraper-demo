@@ -1,0 +1,16 @@
+- Title: Perplexity AI Search Engine  
+- What it does: Provides detailed search results using LLMs, offers AI image generation  
+- Pros:
+  - Deep, detailed search results
+  - Versatile AI image generation
+  - Can be set as default search engine
+- Cons:
+  - Requires Pro plan for full features
+- Who it's for: Users seeking comprehensive search results and image generation  
+- Who it's not for: Users satisfied with basic search engines  
+- Why buy it: Offers a unique combination of search and image generation capabilities  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Perplexity](https://www.perplexity.ai)  
+- Category: Chatbot / Conversational Assistant  
+- Tags: search, AI, image generation, LLM, detailed results, productivity, automation, versatile

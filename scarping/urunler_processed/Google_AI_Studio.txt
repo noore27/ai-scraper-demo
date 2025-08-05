@@ -1,0 +1,19 @@
+- Title: Google AI Studio  
+- What it does: Provides a platform for developers to build and integrate AI models, including Gemini models, into applications.  
+- Pros:
+  - Free usage in all available regions
+  - Supports prototyping and experimentation
+  - Offers a range of AI tools for various use cases
+- Cons:
+  - Limited to Google's ecosystem
+  - Free tier may have usage limits
+- Who it's for: Developers, students, and researchers interested in building AI applications  
+- Who it's not for: Non-technical users or those looking for non-Google AI solutions  
+- Why buy it: Access to advanced AI models and tools for free, ideal for experimentation and development  
+- Pricing: Free  
+- Access type: API  
+- Registration/Purchase link: [Google AI Studio](https://cloud.google.com/ai-platform)  
+- Category: Automation & Integration  
+- Tags: AI, development, prototyping, Google, Gemini, API, integration, free
+
+iconphoto: https://www.gstatic.com/devrel-devsite/prod/vfbd11e784c22f4aaa184963b528a22b42504e1842229d6f6f6b59838a38023ff/cloud/images/favicons/onecloud/favicon.ico

@@ -1,0 +1,15 @@
+- Title: Zoom AI Companion  
+- What it does: Enhances Zoom with AI for better communication  
+- Pros:
+  - Automates meeting summaries
+  - Provides actionable insights
+- Cons:
+  - Limited to Zoom platform
+- Who it's for: Remote teams, virtual collaborators  
+- Who it's not for: Teams not using Zoom  
+- Why buy it: Improves virtual meeting productivity  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Zoom](https://zoom.us)  
+- Category: Meeting / Note-taking Tool  
+- Tags: video conferencing, AI integration, meeting summaries, remote work, collaboration, Zoom, productivity, communication

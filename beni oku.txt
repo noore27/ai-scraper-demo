@@ -1,0 +1,54 @@
+# 🔍 AI Tools Scraper & Directory Website (Demo)
+
+> ⚠️ Bu proje bir bireysel müşteri için özel olarak geliştirilmiştir ve lisansa tabidir.  
+> Bu nedenle GitHub üzerinde paylaşılan bu versiyonda sayfaların yaklaşık %70’i kaldırılmış ve yalnızca örnek kod parçaları bırakılmıştır.  
+> Aşağıda ise orijinal projenin genel çalışma yapısı anlatılmaktadır.
+
+---
+
+## 🧠 Proje Özeti
+
+Bu proje iki ana aşamadan oluşmaktadır:
+
+### 1. 🔎 Scraping ve İçerik Üretimi
+
+- Uygulama, Google üzerinde belirli anahtar kelimelerle arama yaparak **AI araçları hakkında veri toplamaktadır**.
+- Toplanan veriler arasından işe yarar olanlar filtrelenir ve bu araçlar hakkında:
+  - Açıklama
+  - Avantajlar / Dezavantajlar
+  - Hedef kitle
+  - SEO uyumlu içerik
+  - Etiketler
+  - Kategori bilgisi
+  gibi birçok bilgi otomatik olarak oluşturulur.
+- Bu içerikler, otomatik olarak oluşturulan yazılar şeklinde bir **API aracılığıyla frontend’e gönderilir**.
+
+### 2. 🖥️ Dizin Sitesi (Next.js)
+
+- Next.js ile geliştirilmiş olan bu web arayüzü:
+  - Scraper'dan gelen AI araçlarını listeler
+  - Filtreleme ve kategoriye göre sıralama yapar
+  - Kullanıcı dostu bir arayüzle sunum yapar
+  - Ziyaretçilerin her bir aracın kendi resmi web sitesine yönlenmesine olanak tanır
+
+---
+
+## 🧪 Demo İçerik
+
+Bu repository yalnızca aşağıdakileri içermektedir:
+
+- Projenin genel klasör yapısı
+- Örnek bir scraper fonksiyonu
+- Örnek bir API endpoint
+- Basitleştirilmiş bir Next.js sayfası
+- SEO açısından nasıl içerik üretildiğine dair örnek bir template
+
+---
+
+## 📌 Notlar
+
+- Bu kodlar yalnızca **örnek amaçlıdır** ve tam sürüm değildir.
+- Gerçek veritabanı, iş mantığı, veri temizleme ve AI içerik üretim fonksiyonlarının büyük kısmı paylaşılmamıştır.
+- Tüm hakları saklıdır. Kodların izinsiz kullanımı, paylaşımı veya çoğaltılması yasaktır.
+
+---

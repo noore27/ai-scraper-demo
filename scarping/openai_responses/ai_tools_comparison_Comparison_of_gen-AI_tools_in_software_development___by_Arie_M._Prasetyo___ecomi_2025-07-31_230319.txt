@@ -1,0 +1,56 @@
+- !u$r&u*n  
+- Title: Claude.ai  
+- What it does: General-purpose generative AI tool for developing applications without coding  
+- Pros:
+  - Generates required files and provides installation instructions
+  - Offers comprehensive deployment guidance
+  - Suitable for non-technical users
+- Cons:
+  - May produce errors that require manual fixes
+  - Styling issues may arise
+- Who it's for: Non-technical users, developers looking for quick prototyping  
+- Who it's not for: Users needing highly technical or complex solutions  
+- Why buy it: Simplifies app development without coding expertise  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [claude.ai](https://claude.ai)  
+- Category: Coding Assistant  
+- Tags: AI, coding, development, app, generative, non-technical, deployment, prototyping
+
+- !u$r&u*n  
+- Title: Bolt  
+- What it does: Tool for building software quickly with immediate feedback  
+- Pros:
+  - Quick setup and immediate testing
+  - Comprehensive build and deployment instructions
+  - User-friendly for rapid prototyping
+- Cons:
+  - Instructions may lack clarity
+  - Potential CSS deprecation warnings
+- Who it's for: Developers needing rapid prototyping, non-technical users  
+- Who it's not for: Users requiring detailed technical control  
+- Why buy it: Fast and efficient tool for building MVPs  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [stackblitz.com](https://stackblitz.com)  
+- Category: Coding Assistant  
+- Tags: software, development, rapid, prototyping, feedback, build, deploy, MVP
+
+- !u$r&u*n  
+- Title: GitHub Copilot  
+- What it does: AI-powered coding assistant integrated into IDEs for code generation and editing  
+- Pros:
+  - Integrated with IDEs for seamless workflow
+  - Supports code generation, editing, and repository management
+  - Suitable for technical users
+- Cons:
+  - Complex setup process
+  - May require manual intervention for error correction
+- Who it's for: Experienced developers, technical users  
+- Who it's not for: Non-technical users, beginners  
+- Why buy it: Enhances coding efficiency with AI assistance  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [github.com/features/copilot](https://github.com/features/copilot)  
+- Category: Coding Assistant  
+- Tags: AI, coding, IDE, integration, repository, technical, development, efficiency

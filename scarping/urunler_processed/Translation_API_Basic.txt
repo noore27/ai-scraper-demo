@@ -1,0 +1,19 @@
+- Title: Translation API Basic  
+- What it does: Provides real-time translation and localization for over 100 language pairs.  
+- Pros:
+  - Supports a wide range of languages
+  - Free for the first 500,000 characters per month
+  - Real-time translation capabilities
+- Cons:
+  - Limited to character count per month
+  - May not support advanced customization
+- Who it's for: Developers needing basic translation services for applications  
+- Who it's not for: Users requiring advanced translation features or high volume  
+- Why buy it: Cost-effective solution for basic translation needs  
+- Pricing: Freemium  
+- Access type: API  
+- Registration/Purchase link: [Translation API Basic](https://cloud.google.com/translate)  
+- Category: Translation Tool  
+- Tags: translation, API, Google, language, real-time, localization, free, freemium
+
+iconphoto: https://www.gstatic.com/devrel-devsite/prod/vfbd11e784c22f4aaa184963b528a22b42504e1842229d6f6f6b59838a38023ff/cloud/images/favicons/onecloud/favicon.ico

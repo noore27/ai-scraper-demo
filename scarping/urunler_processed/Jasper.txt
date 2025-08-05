@@ -1,0 +1,17 @@
+- Title: Jasper  
+- What it does: Accelerates content creation for marketing, ensuring brand consistency and personalization.  
+- Pros:
+  - Offers AI-assisted content generation and analytics.
+  - Helps produce high-quality marketing campaigns efficiently.
+  - Supports brand consistency at scale.
+- Cons:
+  - May require a subscription for full features.
+  - Effectiveness can vary based on input quality.
+- Who it's for: Marketing teams, content creators, agencies.  
+- Who it's not for: Individuals not involved in content marketing.  
+- Why buy it: Boost your marketing efforts with AI-driven content creation and insights.  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [jasper.ai](https://www.jasper.ai)  
+- Category: Marketing Tool  
+- Tags: AI, marketing, content, creation, analytics, campaigns, personalization, brand

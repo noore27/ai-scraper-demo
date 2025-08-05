@@ -1,0 +1,18 @@
+- Title: Podcastle  
+- What it does: Enhances audio recordings with AI editing tools  
+- Pros:
+  - Automates audio cleanup and transcription
+  - Professional-sounding results
+- Cons:
+  - Limited to audio editing and recording
+  - May require subscription for full features
+- Who it's for: Podcasters, audio content creators, journalists  
+- Who it's not for: Users needing video editing capabilities  
+- Why buy it: Produce high-quality audio content effortlessly  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Podcastle](https://podcastle.ai/)  
+- Category: Audio Generator  
+- Tags: AI, audio editing, podcasting, recording, transcription, automation, multimedia, sound
+
+iconphoto: https://cdn.prod.website-files.com/6155a03aa50e13493265c4ba/61790aad3d7b9579676988a5_favicon-32.ico

@@ -1,0 +1,18 @@
+- Title: NotebookLM by Google Labs  
+- What it does: Transforms documents into audio discussions for learning  
+- Pros:
+  - Unique audio TLDR feature
+  - Combines multiple sources for comprehensive learning
+  - Supports various content types (text, video)
+- Cons:
+  - Limited to audio format
+- Who it's for: Learners seeking audio-based content summaries  
+- Who it's not for: Users preferring text-based learning  
+- Why buy it: Offers a novel way to learn through audio discussions  
+- Pricing: Free  
+- Access type: Closed source  
+- Registration/Purchase link: [NotebookLM](https://www.google.com/labs/notebooklm)  
+- Category: Education Assistant  
+- Tags: learning, audio, Google, AI, research, note-taking, education, productivity
+
+iconphoto: https://storage.googleapis.com/labs-web-prod/favicon-48x48.png

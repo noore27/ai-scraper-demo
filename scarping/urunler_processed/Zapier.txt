@@ -1,0 +1,17 @@
+- Title: Zapier  
+- What it does: Automates tasks by connecting apps and services  
+- Pros:
+  - Connects over 5,000 apps
+  - No coding required for automation
+  - Streamlines workflows
+- Cons:
+  - Free plan has limited tasks
+  - Complex automations may require learning
+- Who it's for: Businesses, teams needing workflow automation  
+- Who it's not for: Users with simple, infrequent automation needs  
+- Why buy it: Simplify and automate workflows across multiple platforms  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Zapier](https://www.zapier.com)  
+- Category: Automation & Integration  
+- Tags: automation, integration, workflow, apps, services, tasks, productivity, AI

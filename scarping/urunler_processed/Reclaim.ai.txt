@@ -1,0 +1,19 @@
+- Title: Reclaim.ai  
+- What it does: Scheduling app for improving work-life balance and productivity  
+- Pros:
+  - Schedules meetings and finds focus time
+  - Integrates with project management tools
+  - Smart 1:1s feature for optimal meeting times
+- Cons:
+  - Not a standalone calendar
+  - Features may not justify switching from existing tools
+- Who it's for: Users needing improved scheduling and focus time  
+- Who it's not for: Users satisfied with existing calendar tools  
+- Why buy it: Enhance productivity with smart scheduling and focus time  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Reclaim.ai](https://reclaim.ai/)  
+- Category: Meeting / Note-taking Tool  
+- Tags: AI, scheduling, productivity, focus, meetings, integration, work-life balance, management
+
+iconphoto: https://cdn.prod.website-files.com/67859049c02d67b2cfcceebf/67859049c02d67b2cfccf4f0_favicon.ico

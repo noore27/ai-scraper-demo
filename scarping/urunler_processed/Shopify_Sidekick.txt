@@ -1,0 +1,16 @@
+- Title: Shopify Sidekick  
+- What it does: Assists with e-commerce tasks and analytics on Shopify  
+- Pros:
+  - Simplifies e-commerce operations
+  - Provides business insights
+  - Drafts product descriptions
+- Cons:
+  - Limited to Shopify platform users
+- Who it's for: E-commerce businesses, Shopify users, online retailers  
+- Who it's not for: Non-Shopify e-commerce platforms  
+- Why buy it: Enhances e-commerce efficiency with AI assistance  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Shopify](https://www.shopify.com)  
+- Category: Virtual Assistant / Personal Assistant  
+- Tags: e-commerce, AI, Shopify, automation, analytics, product descriptions, insights, retail

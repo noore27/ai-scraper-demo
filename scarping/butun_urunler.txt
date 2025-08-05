@@ -1,0 +1,134 @@
+AdCreative.ai
+Adobe Express
+Adobe Firefly
+AI Summarizer
+Altered Studio
+Any.do
+Aragon
+Arc Browser
+Asana AI
+Bard
+BeeDone
+Bolt
+Buffer
+Buffer AI Assistant
+Canva
+Canva Magic Studio
+Chatbase
+ChatGPT
+ChatGPT by OpenAI
+ChatGPT Plus
+Claude
+Claude by Anthropic
+Claude.ai
+Cleanup.Pictures
+ClickUp AI
+Clockwise
+Cloud Vision
+Consensus
+Cursor AI Code Editor
+Dall-E 2
+DALL·E
+DALL·E 3
+Deep Nostalgia
+Descript
+Firebase Studio
+Fireflies
+Fireflies.ai
+Fliki
+Freshdesk Freddy AI Copilot
+Gamma
+Gen-1
+GitHub Copilot
+Google AI Studio
+Google Cloud AI Platform
+Grammarly
+Grok AI Chatbot
+Guru
+Humata
+Hypotenuse AI
+IBM Watson Studio
+Interviews by AI
+Jasper
+Jasper AI
+Julius.ai
+Kickresume
+Krisp
+Lalal.ai
+Legal Robot
+LiveChat
+Looka
+Lumen5
+Mailchimp
+Microsoft 365 Copilot
+Microsoft Power BI
+Midjourney
+Midjourney AI Platform
+Missive
+Monday
+Motion
+Murf
+Natural Language API
+NotebookLM
+NotebookLM by Google Labs
+Notion
+Notion AI
+Otter
+Otter.ai
+Perplexity
+Perplexity AI
+Perplexity AI Search Engine
+Podcastle
+QuillBot
+Recast
+Reclaim
+Reclaim.ai
+RescueTime
+RingCentral AI Assistant
+RingCentral AI Receptionist
+RingSense
+Runway
+Sage
+Salesforce Agentforce Assistant
+Salesforce Einstein
+Shopify Sidekick
+Shortwave
+SlidesAI
+Slidesgo
+Socratic
+Soundraw
+Speech-to-Text
+Speechify
+Sprout Social
+Stable Diffusion 2
+StoryChief
+SurferSEO
+Synthesia
+Tableau Pulse
+Tableau with Einstein Discovery
+Taskade
+Text-to-Speech
+Texts.com
+Tidio
+TimeHero
+Timely
+Todoist
+Translation API Basic
+Trello
+Trello with Butler AI
+TryEllie
+Tugan.ai
+Type
+Typeframes
+VEED
+Video Intelligence
+Vista Social
+Warp Terminal
+WellSaid Labs
+Windsurf AI Code Editor
+Wix AI Website Builder
+Writesonic
+Xero
+Zapier
+Zoom AI Companion
+Zoom With AI Companion

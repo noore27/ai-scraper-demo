@@ -1,0 +1,19 @@
+- Title: Texts.com  
+- What it does: Unified inbox for messages from various platforms with AI integration  
+- Pros:
+  - Saves time by consolidating messages
+  - AI drafts responses and summarizes conversations
+  - Privacy-focused with end-to-end encryption
+- Cons:
+  - No mobile application
+  - Occasional lag when loading messages
+- Who it's for: Users managing multiple social media accounts  
+- Who it's not for: Users needing mobile access to messages  
+- Why buy it: Streamline communication with a unified inbox and AI assistance  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Texts.com](https://texts.com/)  
+- Category: Social Media Manager  
+- Tags: AI, messaging, inbox, social media, communication, privacy, productivity, integration
+
+iconphoto: https://texts.com/favicon.png

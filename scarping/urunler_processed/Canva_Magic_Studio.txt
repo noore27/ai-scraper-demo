@@ -1,0 +1,17 @@
+- Title: Canva Magic Studio  
+- What it does: Boosts creativity with AI-generated content and designs  
+- Pros:
+  - Generates copy, layouts, edits, and animations
+  - Enhances branding assets
+  - User-friendly interface
+- Cons:
+  - Full features require Pro plan
+  - May not suit highly customized design needs
+- Who it's for: Designers, marketers, creatives needing quick design solutions  
+- Who it's not for: Users needing highly customized or unique designs  
+- Why buy it: Enhance creativity and productivity with AI-driven design tools  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Canva](https://www.canva.com)  
+- Category: Image Editing  
+- Tags: design, AI, creativity, graphics, branding, content, animation, editing

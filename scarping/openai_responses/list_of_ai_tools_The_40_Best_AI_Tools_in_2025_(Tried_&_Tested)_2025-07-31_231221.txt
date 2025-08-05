@@ -1,0 +1,18 @@
+- !u$r&u*n  
+- Title: Synthesia  
+- What it does: AI video generator for creating realistic human avatar videos  
+- Pros:
+  - Simplifies video production without cameras or studios
+  - Supports 230+ avatars and 140+ languages
+  - Offers customizable avatars and a variety of templates
+  - Ideal for training, marketing, and internal communications
+- Cons:
+  - Not designed for storytelling or cinematic visuals
+- Who it's for: Learning and development teams, businesses needing quick video content  
+- Who it's not for: Filmmakers or those needing cinematic quality  
+- Why buy it: Create professional videos quickly and affordably  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [synthesia.io](https://www.synthesia.io)  
+- Category: Video Generator  
+- Tags: video, avatars, AI, training, marketing, communication, language, templates

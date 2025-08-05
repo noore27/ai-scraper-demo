@@ -1,0 +1,19 @@
+- Title: Missive  
+- What it does: Email and message management tool with AI integration  
+- Pros:
+  - Unified inbox for all communications
+  - AI drafts and corrects emails
+  - Team collaboration features
+- Cons:
+  - Free version is limited
+  - Initial setup can be time-consuming
+- Who it's for: Teams needing efficient email and message management  
+- Who it's not for: Users looking for a simple email client  
+- Why buy it: Enhance communication efficiency with AI and collaboration features  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Missive](https://missiveapp.com/)  
+- Category: Email Assistant  
+- Tags: AI, email, messaging, inbox, collaboration, productivity, communication, management
+
+iconphoto: https://cdn.prod.website-files.com/66c7823b4706f4a0a95d2d31/67100e5ec7263b51ddb97437_missive-ico.png

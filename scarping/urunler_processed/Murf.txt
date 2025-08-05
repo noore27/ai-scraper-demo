@@ -1,0 +1,18 @@
+- Title: Murf  
+- What it does: Converts text to natural-sounding speech  
+- Pros:
+  - Wide selection of voices and languages
+  - Easy integration into content
+- Cons:
+  - Limited to text-to-speech functionality
+  - May require subscription for full features
+- Who it's for: Marketers, educators, content creators  
+- Who it's not for: Users needing human voice recordings  
+- Why buy it: Enhance content with professional voiceovers  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Murf](https://murf.ai/)  
+- Category: Audio Generator  
+- Tags: AI, text-to-speech, voiceover, audio, content, automation, languages, multimedia
+
+iconphoto: https://app-assets.website-files.com/static/favicon_designer.88fce7c7f8.png

@@ -1,0 +1,19 @@
+- Title: Humata  
+- What it does: AI tool for summarizing and extracting information from complex documents  
+- Pros:
+  - Quickly summarizes large documents
+  - Search functionality within documents
+  - Provides citation links for references
+- Cons:
+  - AI struggles with context in nuanced documents
+  - ChatGPT plugin may offer similar features
+- Who it's for: Researchers dealing with extensive documents  
+- Who it's not for: Users needing detailed context in summaries  
+- Why buy it: Save time with quick document summaries and search functionality  
+- Pricing: Paid  
+- Access type: Closed source  
+- Registration/Purchase link: [Humata](https://www.humata.ai/)  
+- Category: Data Analysis Tool  
+- Tags: AI, documents, summarization, extraction, citations, research, productivity, information
+
+iconphoto: https://www.humata.ai/favicon.ico

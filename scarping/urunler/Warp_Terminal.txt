@@ -1,0 +1,16 @@
+- Title: Warp Terminal  
+- What it does: AI-powered terminal for macOS and Linux  
+- Pros:
+  - Fast, written in Rust
+  - IDE-like input editor
+  - Team collaboration tools
+- Cons:
+  - Limited to macOS and Linux users
+- Who it's for: Developers seeking a fast, AI-enhanced terminal  
+- Who it's not for: Windows users  
+- Why buy it: Enhances productivity with AI and collaboration features  
+- Pricing: Free  
+- Access type: Closed source  
+- Registration/Purchase link: [Warp Terminal](https://www.warp.dev)  
+- Category: Coding Assistant  
+- Tags: terminal, AI, Rust, macOS, Linux, development, collaboration, productivity

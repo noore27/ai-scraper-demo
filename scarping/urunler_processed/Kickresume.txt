@@ -1,0 +1,17 @@
+- Title: Kickresume  
+- What it does: AI-powered resume and cover letter builder  
+- Pros:
+  - Quick creation of job application materials
+  - Personal portfolio and website options
+  - Tailors content to job descriptions
+- Cons:
+  - Premium features require subscription
+  - May not suit highly customized resumes
+- Who it's for: Job seekers, students, professionals needing application materials  
+- Who it's not for: Users needing highly customized or unique resumes  
+- Why buy it: Create tailored job applications quickly and easily  
+- Pricing: Freemium  
+- Access type: Closed source  
+- Registration/Purchase link: [Kickresume](https://www.kickresume.com)  
+- Category: Writing & Language Checking  
+- Tags: resume, cover letter, job, application, AI, creation, portfolio, website
